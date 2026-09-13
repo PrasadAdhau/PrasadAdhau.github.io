@@ -24,7 +24,7 @@ const projects = [
       "Computer Vision",
       "Python",
     ],
-    githubUrl: "#",
+    githubUrl: "https://github.com/PrasadAdhau/NeuroExplain",
     image: "/images/NeuroExplain.png",
   },
   {
