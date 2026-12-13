@@ -8,6 +8,14 @@ import { Briefcase, GraduationCap, Calendar } from "lucide-react"
 
 const workExperience = [
   {
+    title: "AI Engineer Intern",
+    company: "Schreiber Excavating | Rochester, NY",
+    logoSrc: "/images/schreiber-excavating.png",
+    period: "Oct 2026 - Present",
+    description:
+      "Building AI-powered solutions to transform construction operations through secure MCP integrations, agentic AI workflows, and data analytics. Digitizing manual processes such as daily truck log tracking and payroll, reducing administrative workload and improving operational efficiency. Deployed telematics pipelines for 46 equipment units and developing predictive analytics dashboards to optimize labor productivity and scheduling across 12 active projects.",
+  },
+  {
     title: "Teaching Assistant",
     company: "Rochester Institute of Technology",
     period: "Aug 2024 - Dec 2025",
@@ -86,9 +94,15 @@ function JourneyEntry({
   description?: string
   side?: "left" | "right"
 }) {
+  const isSchreiberLogo = logoSrc === "/images/schreiber-excavating.png"
+  const useLightLogoBackground =
+    logoSrc === "/images/accenture-logo-0.png" ||
+    logoSrc === "/images/nagarro.png" ||
+    logoSrc === "/images/techwalnut.jpeg"
   const useContainLogo =
     !!logoSrc &&
-    (logoSrc.includes("nagarro") ||
+    (isSchreiberLogo ||
+      logoSrc.includes("nagarro") ||
       logoSrc.includes("techwalnut") ||
       logoSrc.includes("accenture") ||
       logoSrc.includes("nagpur"))
@@ -107,7 +121,7 @@ function JourneyEntry({
               alt={`${organization} logo`}
               width={96}
               height={96}
-              className={`w-full h-full ${useContainLogo ? "object-contain p-1.5" : "object-cover"}`}
+              className={`w-full h-full ${isSchreiberLogo ? "object-contain bg-white" : useContainLogo ? "object-contain p-1.5" : "object-cover"} ${useLightLogoBackground ? "dark:bg-white" : ""}`}
             />
           ) : (
             <Briefcase className="w-6 h-6 text-brand-accent/70" />

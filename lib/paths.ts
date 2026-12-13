@@ -9,4 +9,4 @@ export function withBasePath(path: string) {
 }
 
 // Bump the version when the resume PDF changes so browsers fetch the latest file.
-export const RESUME_URL = withBasePath("/PrasadAdhau_Resume.pdf?v=20260912")
+export const RESUME_URL = withBasePath("/PrasadAdhau_Resume.pdf?v=20261211")
